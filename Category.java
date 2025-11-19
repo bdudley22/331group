@@ -1,3 +1,4 @@
+
 /**
  * Start of Category class.
  */

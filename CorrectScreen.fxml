@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.text.Font?>
+<!--In the line below I have to change the xmlns line to use version 21 instead of 25, for my pc to run it. Change it back to 25 if you need to. (xmlns="http://javafx.com/javafx/21) - Brooks-->
+<GridPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: green;" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/21" fx:controller="CorrectScreenController">
+  <columnConstraints>
+    <ColumnConstraints hgrow="SOMETIMES" maxWidth="556.8765258789062" minWidth="10.0" prefWidth="520.3597412109375" />
+      <ColumnConstraints hgrow="SOMETIMES" maxWidth="292.4447937011719" minWidth="10.0" prefWidth="79.6402587890625" />
+  </columnConstraints>
+  <rowConstraints>
+    <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+  </rowConstraints>
+   <children>
+      <Label alignment="CENTER" disable="true" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" style="-fx-background-color: green; -fx-opacity: 1;" text="CORRECT!" textAlignment="CENTER" textFill="#00ff2b">
+         <font>
+            <Font name="Avenir Black Oblique" size="96.0" />
+         </font>
+      </Label>
+      <Button fx:id="ContinueButton" alignment="CENTER" mnemonicParsing="false" onAction="#CorrectButton" prefHeight="52.0" prefWidth="80.0" style="-fx-background-color: yellow;" text="Continue" textAlignment="CENTER" textFill="#000c68" GridPane.columnIndex="1" GridPane.valignment="BOTTOM">
+         <font>
+            <Font name="Avenir Black" size="13.0" />
+         </font>
+      </Button>
+   </children>
+</GridPane>

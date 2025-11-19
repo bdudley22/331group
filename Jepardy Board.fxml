@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.text.Font?>
+
+<!--This fx: controller line is what links this fxml to the controller class. - Brooks-->
+
+<GridPane gridLinesVisible="true" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="JeopardyBoardController">
+  <columnConstraints>
+      <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+      <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+      <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+    <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+    <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+  </columnConstraints>
+  <rowConstraints>
+      <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+      <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+      <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+    <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+    <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+    <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+  </rowConstraints>
+   <children>
+      <Button fx:id="history100button" alignment="CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleQselect" style="-fx-background-color: #000080;" text="\$100" textFill="#ffd000" GridPane.rowIndex="1">
+         <font>
+            <Font name="Avenir Black" size="32.0" />
+         </font>
+      </Button>
+      <Button fx:id="history200button" alignment="CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleQselect" style="-fx-background-color: #000080;" text="\$200" textFill="#ffd000" GridPane.rowIndex="2">
+         <font>
+            <Font name="Avenir Black" size="32.0" />
+         </font>
+      </Button>
+      <Button fx:id="history300button" alignment="CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleQselect" style="-fx-background-color: #000080;" text="\$300" textFill="#ffd000" GridPane.rowIndex="3">
+         <font>
+            <Font name="Avenir Black" size="32.0" />
+         </font>
+      </Button>
+      <Button fx:id="history400button" alignment="CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleQselect" style="-fx-background-color: #000080;" text="\$400" textFill="#ffd000" GridPane.rowIndex="4">
+         <font>
+            <Font name="Avenir Black" size="32.0" />
+         </font>
+      </Button>
+      <Button fx:id="history500button" alignment="CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleQselect" style="-fx-background-color: #000080;" text="\$500" textFill="#ffd000" GridPane.rowIndex="5">
+         <font>
+            <Font name="Avenir Black" size="32.0" />
+         </font>
+      </Button>
+      <Label fx:id="historycat" alignment="CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" style="-fx-background-color: #000080;" text="History" textFill="#ffd100">
+         <font>
+            <Font name="Avenir Black" size="22.0" />
+         </font>
+      </Label>
+      <Button fx:id="sports100button" alignment="CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleQselect" style="-fx-background-color: #000080;" text="\$100" textFill="#ffd000" GridPane.columnIndex="1" GridPane.rowIndex="1">
+         <font>
+            <Font name="Avenir Black" size="32.0" />
+         </font>
+      </Button>
+      <Button fx:id="Popculture100button" alignment="CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleQselect" style="-fx-background-color: #000080;" text="\$100" textFill="#ffd000" GridPane.columnIndex="2" GridPane.rowIndex="1">
+         <font>
+            <Font name="Avenir Black" size="32.0" />
+         </font>
+      </Button>
+      <Button fx:id="Geography100button" alignment="CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleQselect" style="-fx-background-color: #000080;" text="\$100" textFill="#ffd000" GridPane.columnIndex="3" GridPane.rowIndex="1">
+         <font>
+            <Font name="Avenir Black" size="32.0" />
+         </font>
+      </Button>
+      <Button fx:id="science100button" alignment="CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleQselect" style="-fx-background-color: #000080;" text="\$100" textFill="#ffd000" GridPane.columnIndex="4" GridPane.rowIndex="1">
+         <font>
+            <Font name="Avenir Black" size="32.0" />
+         </font>
+      </Button>
+      <Button fx:id="sports200button" alignment="CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleQselect" style="-fx-background-color: #000080;" text="\$200" textFill="#ffd000" GridPane.columnIndex="1" GridPane.rowIndex="2">
+         <font>
+            <Font name="Avenir Black" size="32.0" />
+         </font>
+      </Button>
+      <Button fx:id="Popculture200button" alignment="CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleQselect" style="-fx-background-color: #000080;" text="\$200" textFill="#ffd000" GridPane.columnIndex="2" GridPane.rowIndex="2">
+         <font>
+            <Font name="Avenir Black" size="32.0" />
+         </font>
+      </Button>
+      <Button fx:id="Geography200button" alignment="CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleQselect" style="-fx-background-color: #000080;" text="\$200" textFill="#ffd000" GridPane.columnIndex="3" GridPane.rowIndex="2">
+         <font>
+            <Font name="Avenir Black" size="32.0" />
+         </font>
+      </Button>
+      <Button fx:id="science200button" alignment="CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleQselect" style="-fx-background-color: #000080;" text="\$200" textFill="#ffd000" GridPane.columnIndex="4" GridPane.rowIndex="2">
+         <font>
+            <Font name="Avenir Black" size="32.0" />
+         </font>
+      </Button>
+      <Button fx:id="sports300button" alignment="CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleQselect" style="-fx-background-color: #000080;" text="\$300" textFill="#ffd000" GridPane.columnIndex="1" GridPane.rowIndex="3">
+         <font>
+            <Font name="Avenir Black" size="32.0" />
+         </font>
+      </Button>
+      <Button fx:id="Popculture300button" alignment="CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleQselect" style="-fx-background-color: #000080;" text="\$300" textFill="#ffd000" GridPane.columnIndex="2" GridPane.rowIndex="3">
+         <font>
+            <Font name="Avenir Black" size="32.0" />
+         </font>
+      </Button>
+      <Button fx:id="Geography300button" alignment="CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleQselect" style="-fx-background-color: #000080;" text="\$300" textFill="#ffd000" GridPane.columnIndex="3" GridPane.rowIndex="3">
+         <font>
+            <Font name="Avenir Black" size="32.0" />
+         </font>
+      </Button>
+      <Button fx:id="science300button" alignment="CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleQselect" style="-fx-background-color: #000080;" text="\$300" textFill="#ffd000" GridPane.columnIndex="4" GridPane.rowIndex="3">
+         <font>
+            <Font name="Avenir Black" size="32.0" />
+         </font>
+      </Button>
+      <Button fx:id="sports400button" alignment="CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleQselect" style="-fx-background-color: #000080;" text="\$400" textFill="#ffd000" GridPane.columnIndex="1" GridPane.rowIndex="4">
+         <font>
+            <Font name="Avenir Black" size="32.0" />
+         </font>
+      </Button>
+      <Button fx:id="Popculture400button" alignment="CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleQselect" style="-fx-background-color: #000080;" text="\$400" textFill="#ffd000" GridPane.columnIndex="2" GridPane.rowIndex="4">
+         <font>
+            <Font name="Avenir Black" size="32.0" />
+         </font>
+      </Button>
+      <Label fx:id="sportscat" alignment="CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" style="-fx-background-color: #000080;" text="Sports" textFill="#ffd100" GridPane.columnIndex="1">
+         <font>
+            <Font name="Avenir Black" size="22.0" />
+         </font>
+      </Label>
+      <Label fx:id="popculturecat" alignment="CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" style="-fx-background-color: #000080;" text="Pop Culture" textFill="#ffd100" GridPane.columnIndex="2">
+         <font>
+            <Font name="Avenir Black" size="22.0" />
+         </font>
+      </Label>
+      <Label fx:id="geographycat" alignment="CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" style="-fx-background-color: #000080;" text="Geography" textFill="#ffd100" GridPane.columnIndex="3">
+         <font>
+            <Font name="Avenir Black" size="22.0" />
+         </font>
+      </Label>
+      <Label fx:id="sciencecat" alignment="CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" style="-fx-background-color: #000080;" text="Science" textFill="#ffd100" GridPane.columnIndex="4">
+         <font>
+            <Font name="Avenir Black" size="22.0" />
+         </font>
+      </Label>
+      <Button fx:id="Geography400button" alignment="CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleQselect" style="-fx-background-color: #000080;" text="\$400" textFill="#ffd000" GridPane.columnIndex="3" GridPane.rowIndex="4">
+         <font>
+            <Font name="Avenir Black" size="32.0" />
+         </font>
+      </Button>
+      <Button fx:id="science400button" alignment="CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleQselect" style="-fx-background-color: #000080;" text="\$400" textFill="#ffd000" GridPane.columnIndex="4" GridPane.rowIndex="4">
+         <font>
+            <Font name="Avenir Black" size="32.0" />
+         </font>
+      </Button>
+      <Button fx:id="sports500button" alignment="CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleQselect" style="-fx-background-color: #000080;" text="\$500" textFill="#ffd000" GridPane.columnIndex="1" GridPane.rowIndex="5">
+         <font>
+            <Font name="Avenir Black" size="32.0" />
+         </font>
+      </Button>
+      <Button fx:id="Popcutlure500button" alignment="CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleQselect" style="-fx-background-color: #000080;" text="\$500" textFill="#ffd000" GridPane.columnIndex="2" GridPane.rowIndex="5">
+         <font>
+            <Font name="Avenir Black" size="32.0" />
+         </font>
+      </Button>
+      <Button fx:id="Geography500button" alignment="CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleQselect" style="-fx-background-color: #000080;" text="\$500" textFill="#ffd000" GridPane.columnIndex="3" GridPane.rowIndex="5">
+         <font>
+            <Font name="Avenir Black" size="32.0" />
+         </font>
+      </Button>
+      <Button fx:id="science500button" alignment="CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleQselect" style="-fx-background-color: #000080;" text="\$500" textFill="#ffd000" GridPane.columnIndex="4" GridPane.rowIndex="5">
+         <font>
+            <Font name="Avenir Black" size="32.0" />
+         </font>
+      </Button>
+   </children>
+</GridPane>
