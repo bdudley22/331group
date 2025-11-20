@@ -21,9 +21,15 @@ public class QuestionController {
 
     @FXML
     private void SubmitButton(ActionEvent event) {
+        // (Optional) Check if the answer is correct – if needed
 
+        // Disable and darken the previously clicked button
+        game.disableLastClickedButton();
 
+        // Go to the "Correct" screen (you can also conditionally use correct/wrong screens)
+        game.showCorrectScene();
     }
+
 
     public void initialize() {
         // Code to run when the FXML is loaded
@@ -35,6 +41,7 @@ public class QuestionController {
 
     //new method, when player clicks submit in the question scene, it launches the correct answer scene. - Brooks
     public void CorrectAnswer(){
-        game.showCorrectScene();
+        game.disableLastClickedButton();  // disable the used button
+        game.showCorrectScene();          // show correct screen
     }
 }

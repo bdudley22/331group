@@ -7,7 +7,7 @@
 <?import javafx.scene.layout.RowConstraints?>
 <?import javafx.scene.text.Font?>
 <!--In the line below I have to change the xmlns line to use version 21 instead of 25, for my pc to run it. Change it back to 25 if you need to. (xmlns="http://javafx.com/javafx/21) - Brooks-->
-<GridPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: green;" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/21" fx:controller="CorrectScreenController">
+<GridPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: green;" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/25" fx:controller="CorrectScreenController">
   <columnConstraints>
     <ColumnConstraints hgrow="SOMETIMES" maxWidth="556.8765258789062" minWidth="10.0" prefWidth="520.3597412109375" />
       <ColumnConstraints hgrow="SOMETIMES" maxWidth="292.4447937011719" minWidth="10.0" prefWidth="79.6402587890625" />

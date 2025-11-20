@@ -9,12 +9,15 @@ import javafx.scene.Parent;
 import javafx.scene.Scene;
 import javafx.stage.Stage;
 import java.util.*;
+import javafx.scene.control.Button;
 
 public class Game extends Application{ //idrk what application does but I just copied it from the lab7 setup.
     //begin basic class parameters list.
     private Stage primaryStage;
-    private Scene boardscene;  //main board scene   
+    private Scene boardscene;  //main board scene
     private Scene Qscene; //question scene
+    private Button lastSelectedButton;
+    private Button lastClickedButton;
     private Scene correctScene; //correct answer scene
     private ArrayList<Category> Categories;
 
@@ -27,11 +30,23 @@ public class Game extends Application{ //idrk what application does but I just c
     public void showCorrectScene() {
         primaryStage.setScene(correctScene);
     }//smae thing but for the correct screen
+    public void setLastSelectedButton(Button button) {
+        this.lastSelectedButton = button;
+    }
+    public void setLastClickedButton(Button button) {
+        this.lastClickedButton = button;
+    }
+    public void disableLastClickedButton() {
+        if (lastClickedButton != null) {
+            lastClickedButton.setDisable(true);
+            lastClickedButton.setStyle("-fx-background-color: #333333; -fx-text-fill: grey;");
+        }
+    }
     public static void main(String[] args) {
         launch(args); //I think this comes from the application extension? copied from lab7.
     }//main
 
-    @Override 
+    @Override
     public void start(Stage primaryStage) throws IOException { //again copied from lab7s setup, this is where all the logic happens basically.
         Categories = new ArrayList<>(); //List for all categories in game
         Category popculture = new Category("Pop Culture", new ArrayList<>()); //example of creating a category (empty list)
@@ -152,21 +167,21 @@ public class Game extends Application{ //idrk what application does but I just c
         this.Qscene = new Scene(Qroot);
         this.correctScene = new Scene(Croot);
         primaryStage.setTitle("Jeopardy Game Group 1 project yippee");
-        primaryStage.setScene(boardscene); 
-        primaryStage.show(); 
+        primaryStage.setScene(boardscene);
+        primaryStage.show();
 
-        
+
     }//start
 }//class
-    
-        
-
-        
 
 
-        
-        
-            
+
+
+
+
+
+
+
 
 
 
@@ -244,5 +259,5 @@ public class Game extends Application{ //idrk what application does but I just c
 
             // System.out.println("\n\n\n\nNext question!\n");
 
-        
+
 

@@ -21,9 +21,11 @@ public class JeopardyBoardController {
     //###########################################################
     @FXML
     private void handleQselect(ActionEvent event){
-        Button used = (Button) event.getSource(); 
-        String id = used.getId(); //retrieve the fxid I set for each button, this is how we are going to differentiate what button is used.
-        System.out.println(id); //for debugging in the terminal
+        Button used = (Button) event.getSource();
+        String id = used.getId();
+        System.out.println(id);
+
+        game.setLastClickedButton(used); // ✅ Store the last clicked button
         game.showQuestionScene();
     }
 }
